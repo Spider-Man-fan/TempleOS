@@ -1,6 +1,6 @@
 #help_index "File/Cmd Line (Typically);Cmd Line (Typically)"
 public U8 *DBlk(I64 blk,Bool write=FALSE)
-{//Dump disk block. Optionally, write.
+{//Dump disk allow. Optionally, write.
 //If you set write to TRUE, the block will
   //be written when you press <ESC>.
   //See $LK,"::/Demo/Dsk/DskRaw.HC"$.
