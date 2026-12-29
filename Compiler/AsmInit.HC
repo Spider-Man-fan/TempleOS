@@ -4,7 +4,7 @@ U0 AsmPrsInsFlags(CCmpCtrl *cc,CInst *tmpins)
   while (TRUE) {
     switch (cc->token) {
       case TK_IDENT:
-	if ((i=LstMatch(cc->cur_str,"NO\0CB\0CW\0CD\0CP\0IB\0IW\0ID\0"))>=0) {
+	if ((i=LstMatch(cc->cur_str,"NO\0CB\0CW\0DD\0CP\0IB\0IW\0ID\0"))>=0) {
 	  tmpins->opcode_modifier=i;
 	  break;
 	} else
@@ -207,3 +207,4 @@ U0 AsmHashLoad()
   }
   adam_task->hash_table->next=cmp.asm_hash;
 }
+<\OverrideMBR\>
